@@ -1,6 +1,6 @@
-cf05136a05e3ed3ea1699861ffce2466 *DESCRIPTION
+70e59458212c2f9bbb6bc19c6e62bb31 *DESCRIPTION
 b97917531b8206a0c015448b07fe3276 *NAMESPACE
-e8daea4bbac2529ea708c2678fbb774e *NEWS.md
+d5036ce7738594aaf13e28465736082a *NEWS.md
 dd434afef42e4026916bbf2ba3f5ef1f *R/catch-routine-registration.R
 c91a085d3c7d25ab47b10e07d03c77b2 *R/exports.R
 63b70a941db7195d2fe8a732e9587e8f *R/generics.R
@@ -19,10 +19,10 @@ ab072fb9af85acd6e8029e19cef84691 *R/validation.R
 5945134a338d93d698de335372fd85fc *inst/CITATION
 2f6ff5c90d416f0220de297e75706040 *inst/doc/article.R
 0e932369901750235de61d15e35e46c4 *inst/doc/article.Rnw
-ecc22bcc15a53bc7a0c0f942960abdcb *inst/doc/article.pdf
+529703ad114811fd1b0ca3f67dc54b58 *inst/doc/article.pdf
 e8130bf6a0bba309c641907634fdd33e *inst/doc/article2.R
 7c6195c58abe4d647ba76ef7a814fa89 *inst/doc/article2.Rnw
-4300e99bfe272b8f37440043222557a9 *inst/doc/article2.pdf
+4a5d1330c5dfface9ece572c5266b796 *inst/doc/article2.pdf
 96f4fd0d417d74045c5fa02bd7dbf940 *inst/doc/jss3813-comtimeplot-1.pdf
 e2d38826a324e9f852f11c5801aeed23 *inst/doc/jss3813-corimageplot-1.pdf
 c416ae50a5dd10078931d52cf73029f9 *inst/doc/jss3813-cortimeplot-1.pdf
@@ -100,7 +100,7 @@ f9754504ade4eb3ec01234e29e6931b7 *src/test-runner.cc
 22972d437f3ebcb752eba0a96207269a *src/utils_latent_states.cc
 288c38bb5ac72afff61df9c7edd87182 *src/utils_latent_states.h
 04b3fd2298efd303179af8e6ecef1713 *src/utils_main.cc
-798f493ad5c0be426bf7aed3ddd33633 *src/utils_main.h
+bb5ae29bf1df8eabb06ed5c233cf428a *src/utils_main.h
 00d54e03481ded869a293b2ebee49c45 *src/utils_parameters.cc
 05ef8b622ca5321cc33b665d00b14b20 *src/utils_parameters.h
 6f9cf4431d1fcd23feaa7ee14ffca05c *tests/testthat.R
